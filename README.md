@@ -12,3 +12,9 @@ re-certification webhooks (agent re-validation + autonomy re-certification).
   (set `SPEC444_ANNEXES` to the bootstrap repo's `spec/annexes` for the schema, or rely on built-in structural checks)
 - Tests: `pytest tests`
 - License: Apache-2.0
+
+## Trust model alignment
+
+Trust in Agentic Operations is a contextual, time-bounded, evidence-dependent and revocable decision — not a permanent property of an agent. This authority implements the **Capability and Policy** and **Identity and Provenance** aspects of the [Agentic Operations Trust Model](https://github.com/Agentic-Operation/.github/blob/main/docs/assurance/AO-TM-001-agentic-operations-trust-model.md): model records carry provenance, licence, evaluation evidence and risk class, and resolve to a pinned `id+version+CID` (cross-check C19). A resolved model binding is a bounded dependency, not standing trust: deprecation triggers agent re-validation and autonomy re-certification, because a dependency change invalidates inherited trust. Binding invariant: **Bounded Lifetime**.
+
+Org-level definition: the [trust model section of the organization profile](https://github.com/Agentic-Operation#the-agentic-operations-trust-model) · [AO-TM-001](https://github.com/Agentic-Operation/.github/blob/main/docs/assurance/AO-TM-001-agentic-operations-trust-model.md).
